@@ -1,0 +1,29 @@
+[
+  {
+    "Modelo": "GaussianNB",
+    "Accuracy": 1.0,
+    "F1_Score": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "ROC_AUC": 1.0,
+    "Archivo": "modelo_gaussian_nb.joblib"
+  },
+  {
+    "Modelo": "MLPClassifier",
+    "Accuracy": 0.9946,
+    "F1_Score": 0.9917,
+    "Precision": 1.0,
+    "Recall": 0.9836,
+    "ROC_AUC": 0.9997,
+    "Archivo": "modelo_mlp.joblib"
+  },
+  {
+    "Modelo": "AdaBoostClassifier",
+    "Accuracy": 1.0,
+    "F1_Score": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "ROC_AUC": 1.0,
+    "Archivo": "modelo_adaboost.joblib"
+  }
+]
